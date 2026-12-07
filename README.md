@@ -10,33 +10,49 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+ 1. Open Autodesk Fusion 360 and create a new design.
+
+2. Select the XY plane and click on Create Sketch.
+
+3. Draw the outer shape of the plate using the Line and Arc commands.
+
+4. Set the overall width as 180 mm and height as 162 mm using the Dimension command.
+<img width="330" height="512" alt="Screenshot 2026-11-29 140845" src="https://github.com/user-attachments/assets/9d9d4c89-e136-41d8-8d0e-cc70492b6d83" />
+
+5. Give the required dimensions of 178.14 mm, 159.07 mm and 139.07 mm as shown in the drawing.
+
+6. Draw the rounded portions using the Arc command with radii R20 mm and R21 mm.
+
+7. Click on Finish Sketch and use the Extrude command to give the plate a thickness of 20 mm.
+<img width="565" height="337" alt="Screenshot 2026-11-29 141007" src="https://github.com/user-attachments/assets/04996477-cb80-4611-8b22-5ab36061fa68" />
+
+8. Select the top surface of the plate and create a new sketch.
+
+9. Draw six circles at the required positions using the Circle command.
+
+10. Set the required circle diameters as Ø32 mm and Ø30 mm using the Dimension command.
+
+11. Finish the sketch and use the Extrude command with the Cut option to create the holes.
+<img width="360" height="727" alt="Screenshot 2026-11-29 141132" src="https://github.com/user-attachments/assets/c1195ff2-7296-4ace-a2b5-ab067a8c0766" />
+
+12. Again, select the top surface and create a new sketch for the central portion.
+
+13. Draw the central circular portion and surrounding shapes using the Circle, Line and Arc commands.
+
+14. Finish the sketch and use the Extrude Cut option to create the required openings.
+
+15. Check the dimensions, view the model in isometric view and save the completed design.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
  
  
  ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+ <img width="700" height="642" alt="Screenshot 2026-12-07 152516" src="https://github.com/user-attachments/assets/d9e60385-aed9-459d-b4bd-b70d9421463f" />
+
 
  ## OUTPUT
  
- 
+ <img width="1067" height="737" alt="Screenshot 2026-12-07 152425" src="https://github.com/user-attachments/assets/9f1c1ae4-533b-40f7-be8f-ff5e15ead62e" />
+
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
